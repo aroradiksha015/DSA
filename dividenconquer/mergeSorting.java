@@ -5,7 +5,6 @@ public class mergeSorting{
         }
     }
     public static void mergeSort(int arr[],int si, int ei){
-       
         if(si>=ei){
             return;
         }
@@ -17,9 +16,9 @@ public class mergeSorting{
     public static void merge(int arr[], int si, int mid , int ei){
         int temp[] = new int[ei-si+1];
 
-        int i=si;
-        int j = mid+1;
-        int k=0;
+        int i=si; //iterator for left part
+        int j = mid+1; //iterator for second part
+        int k=0; //iterator for array
 
         while(i<=mid&&j<=ei){
             if(arr[i]<arr[j]){

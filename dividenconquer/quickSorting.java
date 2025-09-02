@@ -9,8 +9,8 @@ public class quickSorting {
             return;
         }
         int pIdx = partition(arr, si, ei);
-        quickSort(arr,si, pIdx-1);
-        quickSort(arr, pIdx+1, ei);
+        quickSort(arr,si, pIdx-1); //left
+        quickSort(arr, pIdx+1, ei); //right
     }
     public static int partition(int arr[] , int si , int ei){
         int pivot = arr[ei];

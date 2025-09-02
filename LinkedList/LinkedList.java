@@ -25,7 +25,7 @@ public class LinkedList {
         newNode.next = head;
 
         //make newnode as head
-        head= newNode;
+        head = newNode;
     }
 
     public void addLast(int data){
