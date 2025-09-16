@@ -43,8 +43,9 @@ public class detectloop {
         slow = head;
         Node prev=null;
         while(slow!=fast){
+            prev = slow;
             slow=slow.next;
-            prev=fast;
+            // prev=fast;
             fast=fast.next;
         }
              //remove cycle 

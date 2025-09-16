@@ -65,7 +65,6 @@ public class LinkedList {
         while(i<index-1){
             temp = temp.next;
             i=i+1;
-     
         }
         newNode.next=temp.next;
         temp.next=newNode;
@@ -136,7 +135,7 @@ public class LinkedList {
         if(idx==-1){
             return -1;
         }
-         return idx+1;
+         return idx+1; //no 0-based indexing
     }
     public int helper(int key){
        return  recursiveSearch(head, key);
